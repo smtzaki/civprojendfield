@@ -1,0 +1,37 @@
+Starting AssetCooker...
+Argument '--shaders' has been deprecated and is no longer used.
+XLP cook starting...
+C:\Users\Sid\Documents\Firaxis ModBuddy\Civilization VI\MC_MasterTemplate\MC_MasterTemplate\XLPs\OlmecAtlas.xlp
+Opened output file: C:\Users\Sid\Documents\My Games\Sid Meier's Civilization VI\Mods\MC_MasterTemplate\Platforms\MacOS\BLPs/UI/Icons.blp    For XLP: 'C:\Users\Sid\Documents\Firaxis ModBuddy\Civilization VI\MC_MasterTemplate\MC_MasterTemplate\XLPs\OlmecAtlas.xlp'
+Could not load digest key: ''.  Using mod key to sign BLP.
+Starting 'UI/Icons'
+
+****** Log from Texture: 'ENDMINIcon32' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon32' does not match entity name used by XLP: 'ENDMINIcon32'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon45' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon45' does not match entity name used by XLP: 'ENDMINIcon45'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon48' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon48' does not match entity name used by XLP: 'ENDMINIcon48'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon50' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon50' does not match entity name used by XLP: 'ENDMINIcon50'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon55' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon55' does not match entity name used by XLP: 'ENDMINIcon55'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon64' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon64' does not match entity name used by XLP: 'ENDMINIcon64'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon80' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon80' does not match entity name used by XLP: 'ENDMINIcon80'.  Case sensitivity??
+****** Log from Texture: 'ENDMINIcon256' ********
+--------------
+Entity name in XML file: 'PoNgbeIcon256' does not match entity name used by XLP: 'ENDMINIcon256'.  Case sensitivity??Load finished for: 'UI/Icons' in 0.014 seconds
+Cook finished for: 'UI/Icons' in 0.129 seconds
+Disk write finished for: 'UI/Icons' in 0.038 seconds
+Cleanup finished for: 'UI/Icons' in 0.002 seconds
+XLP cook completed with success.
+Cook completed in 0.190 seconds

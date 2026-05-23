@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..XLP>
+	<m_Version>
+		<major>1</major>
+		<minor>0</minor>
+		<build>0</build>
+		<revision>0</revision>
+	</m_Version>
+	<m_ClassName text="UITexture"/>
+	<m_PackageName text="UI/Icons"/>
+	<m_Entries>
+		<Element>
+			<m_EntryID text="LEADER_ENDMIN_DIPLO_BG"/>
+			<m_ObjectName text="LEADER_ENDMIN_DIPLO_BG"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas200"/>
+			<m_ObjectName text="ENDFIELDAtlas200"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas22"/>
+			<m_ObjectName text="ENDFIELDAtlas22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas256"/>
+			<m_ObjectName text="ENDFIELDAtlas256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas30"/>
+			<m_ObjectName text="ENDFIELDAtlas30"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas36"/>
+			<m_ObjectName text="ENDFIELDAtlas36"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas44"/>
+			<m_ObjectName text="ENDFIELDAtlas44"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas48"/>
+			<m_ObjectName text="ENDFIELDAtlas48"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas50"/>
+			<m_ObjectName text="ENDFIELDAtlas50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas64"/>
+			<m_ObjectName text="ENDFIELDAtlas64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDFIELDAtlas80"/>
+			<m_ObjectName text="ENDFIELDAtlas80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon32"/>
+			<m_ObjectName text="ENDMINIcon32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon45"/>
+			<m_ObjectName text="ENDMINIcon45"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon48"/>
+			<m_ObjectName text="ENDMINIcon48"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon50"/>
+			<m_ObjectName text="ENDMINIcon50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon55"/>
+			<m_ObjectName text="ENDMINIcon55"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon64"/>
+			<m_ObjectName text="ENDMINIcon64"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon80"/>
+			<m_ObjectName text="ENDMINIcon80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ENDMINIcon256"/>
+			<m_ObjectName text="ENDMINIcon256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas200"/>
+			<m_ObjectName text="WerejaguarAtlas200"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas22"/>
+			<m_ObjectName text="WerejaguarAtlas22"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas256"/>
+			<m_ObjectName text="WerejaguarAtlas256"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas32"/>
+			<m_ObjectName text="WerejaguarAtlas32"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas38"/>
+			<m_ObjectName text="WerejaguarAtlas38"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas50"/>
+			<m_ObjectName text="WerejaguarAtlas50"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas70"/>
+			<m_ObjectName text="WerejaguarAtlas70"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas80"/>
+			<m_ObjectName text="WerejaguarAtlas80"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarAtlas95"/>
+			<m_ObjectName text="WerejaguarAtlas95"/>
+		</Element>
+		<Element>
+			<m_EntryID text="WerejaguarHistoricMoment"/>
+			<m_ObjectName text="WerejaguarHistoricMoment"/>
+		</Element>
+		<Element>
+			<m_EntryID text="ColossalHeadHistoricMoment"/>
+			<m_ObjectName text="ColossalHeadHistoricMoment"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ENDMIN_NEUTRAL"/>
+			<m_ObjectName text="LEADER_ENDMIN_NEUTRAL"/>
+		</Element>
+		<Element>
+			<m_EntryID text="LEADER_ENDMIN_BACKGROUND"/>
+			<m_ObjectName text="LEADER_ENDMIN_BACKGROUND"/>
+		</Element>
+	</m_Entries>
+	<m_AllowedPlatforms>
+		<Element>WINDOWS</Element>
+		<Element>LINUX</Element>
+		<Element>MACOS</Element>
+		<Element>IOS</Element>
+	</m_AllowedPlatforms>
+</AssetObjects..XLP>
+
